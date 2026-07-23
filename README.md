@@ -33,13 +33,15 @@ python app.py
 - `app.py` - Ana uygulama kodu
 - `venv/` - Python sanal ortamı (git tarafından yok sayılmalı)
 
-## Örnek Görsel
+## Örnek Görsel ve Örnek Paket
 
 Aşağıdaki örnek görsel, uygulamanın arayüzünü ve anomali tespit sonuçlarını göstermektedir.
 
-![Örnek Ekran Görüntüsü](example_screenshot.png)
+![Örnek Ekran Görüntüsü](Derin Öğrenme ile Zaman Serisi Anomali Tespiti Örneği.png)
 
-> Not: Bu görseli repo köküne `example_screenshot.png` adıyla ekleyebilirsiniz.
+Bu projeyi örnek bir paket olarak da indirebilirsiniz:
+
+- `Zaman-Serisi-Anomali-Tespiti-Example.zip`
 
 ## GitHub Repo Hazırlığı
 
