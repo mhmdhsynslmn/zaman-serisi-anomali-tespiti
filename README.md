@@ -47,14 +47,4 @@ Açılan arayüz penceresinde **"CSV Dosyası Seç"** butonuna tıklayarak anali
 
 ## Örnek Ekran Görüntüsü
 
-![Örnek Ekran Görüntüsü](./Derin Öğrenme ile Zaman Serisi Anomali Tespiti Örneği.png)
-
-## GitHub'a Gönderim Adımları
-
-Bu klasörde yerel bir Git deposu halihazırda başlatılmıştır. Uzaktan repoya bağlamak ve göndermek için sırasıyla şu komutları kullanabilirsiniz:
-
-```
-git remote add origin https://github.com/mhmdhsynslmn/REPI_ADINIZ.git
-git branch -M main
-git push -u origin main
-```
+![Örnek Ekran Görüntüsü](./screenshot.png)
